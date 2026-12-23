@@ -27,6 +27,7 @@ self-hosters.
 
 ### Changed
 
+- Updated the transitive `parse5` and `hast-util-raw` packages to 8.1.1 and 9.2.2, including parse5 security fixes for HTML parsing and serialization.
 - Global OIDC sign-in now finishes at `/api/auth/callback/oidc`. Identity providers that still list `/api/auth/oauth2/callback/oidc` need that redirect URI updated before the next sign-in.
 - Updated production npm dependencies for AI providers, S3, OpenTelemetry, Nuxt, PostHog, Mammoth, Nodemailer, Resend, Undici, Zod, and Drizzle.
 - Updated development npm dependencies for axe-core Playwright, Playwright, Node types, ESLint, Vitest, and vue-tsc.
@@ -51,6 +52,7 @@ self-hosters.
 
 ### Fixed
 
+- Pinned the application Docker image to Node 22.23.5 on Alpine 3.24 so `postgresql16-client` remains available for in-container database backups after Alpine 3.25 removed that package.
 - Updated the physical address in Factory Careers email footers to 5350 Wilshire Blvd #36043, Los Angeles, CA 90036.
 - Use the orange Factory dot for the Careers browser tab and home-screen icons.
 - Pinned Node.js 22.23.5 for local development, CI, and the Docker runtime image, and raised the Node 22 engines floor to that security release.
@@ -66,6 +68,7 @@ self-hosters.
 - Updated the pinned `source-map-js` transitive dependency to 1.2.2 to resolve a denial-of-service advisory in indexed source maps.
 - Pinned local and CI MinIO image pulls to Quay so setup, backup rehearsal, and Playwright storage jobs no longer fail when Docker Hub stops serving the pinned release.
 - Pinned MinIO to the elestio image digest of community RELEASE.2025-09-07, and mc to its original RELEASE.2025-08-13 digest, so Compose, CI, and backup rehearsal can start object storage without a Quay or Docker Hub login.
+- Updated the pinned Vite, Vue I18n, Better Auth, DOMPurify, htmlparser2, and domutils dependencies to resolve current high-severity npm audit advisories.
 - Updated the pinned `js-yaml` and `svgo` transitive dependencies to 4.3.2 and 4.1.0 to resolve current high-severity npm audit advisories.
 - Updated the pinned `@xmldom/xmldom` transitive dependency to 0.8.15 to resolve current XML parser security advisories.
 - Stopped treating expected `/api/readyz` 503 responses during deploys as Microsoft SSO credential failures, and kept operational alert copy specific to the check that actually failed.
