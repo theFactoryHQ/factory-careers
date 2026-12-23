@@ -52,6 +52,7 @@ self-hosters.
 
 ### Fixed
 
+- Retried pull-request `npm ci` installs after transient registry timeouts on the self-hosted validation runner.
 - Pinned the application Docker image to Node 22.23.5 on Alpine 3.24 so `postgresql16-client` remains available for in-container database backups after Alpine 3.25 removed that package.
 - Updated the physical address in Factory Careers email footers to 5350 Wilshire Blvd #36043, Los Angeles, CA 90036.
 - Use the orange Factory dot for the Careers browser tab and home-screen icons.
