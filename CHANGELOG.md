@@ -53,6 +53,7 @@ self-hosters.
 ### Fixed
 
 - Updated the pinned `node-forge` transitive dependency to 1.6.0, closing CVE-2026-159117 (GHSA-9qhm-wq3j-j774) and later node-forge advisories.
+- Updated the pinned `tar` transitive dependency to 8.2.3, closing GHSA-q6pp-gp3x-fc7h, GHSA-qxp6-2fh7-hvwj, and GHSA-4fq2-59rh-c7cw.
 - Raised the Node.js 22 pin to 22.24.0 for local development, CI, and the Docker runtime image on Alpine 3.24.
 - Retried pull-request `npm ci` installs after transient registry timeouts on the self-hosted validation runner.
 - Pinned the application Docker image to Node 22.23.5 on Alpine 3.24 so `postgresql16-client` remains available for in-container database backups after Alpine 3.25 removed that package.
